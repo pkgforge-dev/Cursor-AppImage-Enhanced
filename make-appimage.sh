@@ -17,7 +17,10 @@ export OPTIMIZE_LAUNCH=1
 quick-sharun  \
 	./AppDir/bin/*             \
 	/usr/bin/hostname          \
-	/usr/lib/libnss*           \
+	/usr/lib/libnss3.so*       \
+	/usr/lib/libnssckbi.so*    \
+	/usr/lib/libnsssysinit.so* \
+	/usr/lib/libnssutil3.so*   \
 	/usr/lib/libsoftokn3.so    \
 	/usr/lib/libfreeblpriv3.so \
 	/usr/lib/pkcs11/*
